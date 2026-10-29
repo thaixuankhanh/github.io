@@ -11,13 +11,13 @@ journal:
 conference:
   # no conference papers yet
 
-preprint:
-  - title: "Zero-Shot Linear Quadratic Regulation from Reward-Free Data: Structured Successor Features with Stability and Finite-Sample Guarantees"
-    authors: 'Huy Dao, <strong class="pub-highlight-author">Khanh Thai</strong>, Bao Le'
-    page: https://researchseeehust.github.io/ZeroshotLQR/
-    notes: Coming soon
-    image: ./assets/pub/zslqr/teaser.gif
-    others: '<span class="btn btn-sm z-depth-0 btn-disabled" style="font-size:12px;">Paper</span> <span class="btn btn-sm z-depth-0 btn-disabled" style="font-size:12px;">Code</span>'
+preprint: []  # hidden: Zero-Shot LQR entry commented out below
+  #- title: "Zero-Shot Linear Quadratic Regulation from Reward-Free Data: Structured Successor Features with Stability and Finite-Sample Guarantees"
+  #  authors: 'Huy Dao, <strong class="pub-highlight-author">Khanh Thai</strong>, Bao Le'
+  #  page: https://researchseeehust.github.io/ZeroshotLQR/
+  #  notes: Coming soon
+  #  image: ./assets/pub/zslqr/teaser.gif
+  #  others: '<span class="btn btn-sm z-depth-0 btn-disabled" style="font-size:12px;">Paper</span> <span class="btn btn-sm z-depth-0 btn-disabled" style="font-size:12px;">Code</span>'
 
 # Template for a new entry (put it under journal / conference / preprint):
 #  - title: "Paper title"
